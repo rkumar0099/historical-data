@@ -162,19 +162,24 @@ days = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 2
 #           'BNBUSDT', 'FILUSDT', 'FTMUSDT', 'WLDUSDT', 'XLMUSDT', 'XRPUSDT', 'GRTUSDT', 'XMRUSDT',
 #             'UNIUSDT', "IPUSDT", "JASMYUSDT", "JUPUSDT", "KAITOUSDT", "LINKUSDT", "LTCUSDT",
 #               "MATICUSDT", "MEMEUSDT", "MEWUSDT", "NEARUSDT", "NOTUSDT", "ONDOUSDT", "CHZUSDT", 
-#               "FETUSDT", "GRASSUSDT", "ADAUSDT", "BAKEUSDT", "BOMEUSDT", "1000BONKUSDT", 
+#               "FETSDT", "GRASSUSDT", "ADAUSDT", "BAKEUSDT", "BOMEUSDT", "1000BONKUSDT", 
 #               "1000FLOKIUSDT", "1000SATSUSDT"]
 #symbols = ["WIFUSDT"]
-year = "2020"
+year = "2026"
 #month = "02"
-months = ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12"]
-#months = ["12", "11", "10"]
+#months = ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12"]
+months = ["12"]
+#months = ["11", "10", "09"]
+#months = ["11"]
 #months = ["12", "11", "10", "09"]
 #symbols = ["1000BONKUSDT", "1000FLOKIUSDT", "1000SATSUSDT"]
 #symbols = ["ADAUSDT", "BAKEUSDT", "BOMEUSDT"]
 #symbols = ["CHZUSDT", "FETUSDT", "GRASSUSDT"]
 #symbols = ["IPUSDT", "JASMYUSDT", "JUPUSDT", "KAITOUSDT", "LINKUSDT", "LTCUSDT", "MATICUSDT", "MEMEUSDT", "MEWUSDT", "NEARUSDT", "NOTUSDT", "ONDOUSDT"]
-symbols = ['ETHUSDT']
+#symbols = ['SOLUSDT', 'ADAUSDT', '1000PEPEUSDT', 'WLDUSDT', 'BTCUSDT']
+#symbols = ['BTCUSDT']
+symbols = ["SPCXUSDT", "SNDKUSDT", "MUUSDT", "AMDUSDT", "TSLAUSDT", "XAGUSDT", "XAUUSDT", "NVDAUSDT", "MSTRUSDT"]
+#symbols = ["BTCUSDT", "WLDUSDT", "ADAUSDT", "SOLUSDT", "1000PEPEUSDT"]
 for month in months:
     for symbol in symbols:
         for day in days:
